@@ -8,7 +8,7 @@
 - 会员：{name1}, {name2}, {name3}
 - 新人：{name4}, {name5}, {name6}
 
-{合影图片}
+{合影图片，尽量通过“脸盲助手”将每个人的名字进行标注}
 
 ## 沙龙内容
 
@@ -23,6 +23,7 @@
 1. 第 {N+1} 次CAIC沙龙活动
     1. 轮值主席：{name} @{github name}
     1. 轮值副主席：{name} @{github name}
+1. 学术主席(Chief Academic Counselor)点评
 
 ## 补充、修订方式
 
