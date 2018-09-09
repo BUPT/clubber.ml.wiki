@@ -5,3 +5,5 @@ Welcome to the awesome-chatbot wiki!
 - [[Member Manual]]
 - [[Newcomer Manual]]
 - [[Pull Request Manual]]
+- [[Paper Oral Template]]
+- [[Paper Poster Template]]
