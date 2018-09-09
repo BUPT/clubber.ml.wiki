@@ -1,9 +1,15 @@
 Welcome to the awesome-chatbot wiki!
 
 - [[Code of Conduct]]
-- [[Chairman Manual]]
-- [[Member Manual]]
-- [[Newcomer Manual]]
-- [[Pull Request Manual]]
-- [[Paper Oral Template]]
-- [[Paper Poster Template]]
+- Manual
+  - [[Chairman Manual]]
+  - [[Member Manual]]
+  - [[Newcomer Manual]]
+  - [[Pull Request Manual]]
+- Templates
+  - Paper
+    - [[Paper Oral Template]]
+    - [[Paper Poster Template]]
+  - Meeting
+    - [[Meeting Minutes Template]]
+    - [[Meeting Announcement Template]]
