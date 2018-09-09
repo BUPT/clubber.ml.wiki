@@ -20,8 +20,9 @@
 ## 沙龙结论
 
 1. 第 {N+1} 次CAIC沙龙活动时间：{9月2日（周日）19-22点}
-1. 第 {N+1} 次CAIC沙龙活动轮值主席：{name} @{github name}
-1. 第 {N+2} 次CAIC沙龙活动轮值主席：{name} @{github name}
+1. 第 {N+1} 次CAIC沙龙活动
+    1. 轮值主席：{name} @{github name}
+    1. 轮值副主席：{name} @{github name}
 
 ## 补充、修订方式
 
