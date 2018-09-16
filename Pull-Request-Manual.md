@@ -22,7 +22,10 @@
 
 轮值主席在收到大家的PR后，在会议通知发送之前进行Merge。
 
-**注意**：请在各自的 Pull Request 的描述中，**引用本会议纪要的 issue URL**，以便于会议纪要进行追踪。
+**注意**：
+
+1. 在各自的 Pull Request 的描述中，**引用本会议纪要的 issue URL**，以便于会议纪要进行追踪。
+1. 在 Pull Request 中，说明自己是属于 Oral 还是 Poster.
 
 ## Contributing
 
