@@ -5,7 +5,6 @@
 1. 根据上次活动纪要，以及纪要的回复（PR）情况，撰写本次活动通知
 1. 按照先自愿后投票原则，选出本次沙龙的一个oral，其他为poster.
 1. Merge本次活动相关的Pull Requests
-1. 在活动结束48小时内，将本次活动通知发表于<https://github.com/BUPT/awesome-chatbot/issues/>之下
 
 `Oral/Poster`的确定规则:
 ```python
