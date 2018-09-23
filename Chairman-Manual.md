@@ -47,4 +47,5 @@ else:
 ## 3. 沙龙之后
 
 1. 不晚于活动结束后48小时，将本次活动的纪要发表于 <https://github.com/BUPT/awesome-chatbot/issues/> 之下
+1. 邀请下任轮值主席和副主席的GitHub账号，加入[GitHub Team `awesome-chatbot`](https://github.com/orgs/BUPT/teams/awesome-chatbot/members)并将主席设置为 `maintainer`，并确保主席收到邀请并完成加入
 1. 督促下任轮值主席，按时发出下次活动通知
