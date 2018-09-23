@@ -1,4 +1,4 @@
-1. 新人需要 Watch 沙龙活动组织的 Repository: <https://github.com/BUPT/awesome-chatbot>
+1. 新人需要 `watch` 沙龙活动组织的 Repository: <https://github.com/BUPT/awesome-chatbot>
 1. 新人第一次加入之前，需要经由介绍人详细介绍 Conversational AI Club 的活动规则、目标、规则和背景。
     1. 阅读 Conversational AI Tutorial Slide <https://www.microsoft.com/en-us/research/publication/neural-approaches-to-conversational-ai/>
     1. 阅读前三次沙龙活动纪要 <https://github.com/BUPT/awesome-chatbot/issues>
