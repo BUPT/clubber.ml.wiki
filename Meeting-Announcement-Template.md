@@ -9,6 +9,14 @@
 
 ## 本届沙龙内容
 
-- {name1} @{github name1} [{paper name1}]({wiki url1})
-- {name2} @{github name2} [{paper name2}]({wiki url2})
-- {name3} @{github name3} [{paper name3}]({wiki url3})
+- Oral
+    - {name1} @{github name1} [{paper name1}]({wiki url1})
+- Poster
+    - {name2} @{github name2} [{paper name2}]({wiki url2})
+    - {name3} @{github name3} [{paper name3}]({wiki url3})
+    - {name3} @{github name3} [{paper name3}]({wiki url3})
+
+## 新朋友
+
+1. {newcomer1} @{github name} {bio}
+1. {newcomer2} @{github name} {bio}
