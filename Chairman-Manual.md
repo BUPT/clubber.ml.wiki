@@ -3,6 +3,7 @@
 
 1. 监督上任轮值主席，按时发出上次活动纪要
 1. 根据上次活动纪要，以及纪要的回复（PR）情况，撰写本次活动通知
+1. 如果有新会员申请Colab权限，需要将其Google账号添加到[Colab Jupter Notebook](https://colab.research.google.com/drive/1AO3bwIgzfy63ty8OSSgUPRG1PIii3oo_)的SHARE列表中，并授予EDIT权限。
 1. 按照先自愿后投票原则，选出本次沙龙的一个oral，其他为poster.
 1. Merge本次活动相关的Pull Requests
 
