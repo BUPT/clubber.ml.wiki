@@ -10,6 +10,7 @@
     1. Oral讲解时间为30min-45min，要求：对论文进行**全面深度**解读（模型细节与实验等）
     1. poster为5-15min，要求：在**规定时间**内，对论文的主要**创新点**进行清晰的解读
     1. 守时：**严格控制**论文介绍时间
+1. 如果有代码需要演示，尽量将代码添加到Colab方便大家查阅和运行。CAIC成员共享的 Colab Jupter Notebook 地址： <https://colab.research.google.com/drive/1AO3bwIgzfy63ty8OSSgUPRG1PIii3oo_> （访问前请提供自己的Google账号给轮值主席申请权限）
 
 ### 沙龙github项目
 
