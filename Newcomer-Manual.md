@@ -1,10 +1,17 @@
-1. 新人需要 `watch` 沙龙活动组织的 Repository: <https://github.com/BUPT/awesome-chatbot>
-1. 新人第一次加入之前，需要经由介绍人详细介绍 Conversational AI Club 的活动规则、目标、规则和背景。
-    1. 阅读 Conversational AI Tutorial Slide <https://www.microsoft.com/en-us/research/publication/neural-approaches-to-conversational-ai/>
-    1. 阅读前三次沙龙活动纪要 <https://github.com/BUPT/awesome-chatbot/issues>
+Conversational AI Club，简称CAIC，是一个半开放的聊天机器人爱好者学术研究组织，活动地点主要位于北京邮电大学科研楼。
 
+我们欢迎对ChatBot研究方向有激情，有强烈论文学习和研讨意愿的朋友加入。
+
+如果你自认为符合以上两个条件，那么欢迎你作为新人，参加CAIC的活动。
+
+活动要求：
+
+1. 新人需要一位CAIC沙龙的正式会员推荐。在未来推荐人将作为新人的Mentor
+1. 新人需要 `watch` 沙龙活动组织的 Repository: <https://github.com/BUPT/awesome-chatbot>
+1. 新人第一次加入之前，需要学习 Conversational AI Club 的活动规则、目标、规则和背景：
+    1. （必读）阅读 Conversational AI Tutorial Slide <https://www.microsoft.com/en-us/research/publication/neural-approaches-to-conversational-ai/>
+    1. （必读）阅读沙龙活动纪要 <https://github.com/BUPT/awesome-chatbot/issues>
+    1. （可选）阅读沙龙其他手册 <https://github.com/BUPT/awesome-chatbot/wiki>
 1. 新人第一次可以允许不提交Pull Request参会，如果第二次还想参加活动，则需要按会员要求，作为见习会员加入。
 1. 连续参加三次沙龙活动，可以转正为正式会员。
 1. 如果沙龙活动人数过多，主席有权限将总人数限制在主席认为的合理范围之内。新人有可能会被拒绝参加活动。
-1. 新人如果希望继续参与沙龙活动，需要`fork`和`star`：<https://github.com/BUPT/awesome-chatbot> 与 <https://github.com/BUPT/conversational-ai-club>
-
