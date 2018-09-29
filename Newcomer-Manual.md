@@ -15,6 +15,6 @@ Conversational AI Club，简称CAIC，是一个半开放的聊天机器人爱好
     1. （必读）阅读[Conversational AI Tutorial Slide](https://www.microsoft.com/en-us/research/publication/neural-approaches-to-conversational-ai/)
     1. （必读）阅读[沙龙活动纪要](https://github.com/BUPT/awesome-chatbot/issues)
     1. （可选）阅读[沙龙活动手册](https://github.com/BUPT/awesome-chatbot/wiki)
-1. 新人第一次可以允许不提交Pull Request参会，如果第二次还想参加活动，则需要按会员要求，作为见习会员加入。
+1. 新人第一次参加前推荐提交Pull Request参会；如果第二次还想参加活动，则需要按会员要求必须提交PR后，方可作为见习会员加入。
 1. 连续参加三次沙龙活动，可以转正为正式会员。
 1. 如果沙龙活动人数过多，主席有权限将总人数限制在主席认为的合理范围之内。新人有可能会被拒绝参加活动。
