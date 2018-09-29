@@ -8,8 +8,9 @@ Conversational AI Club，简称CAIC，是一个半开放的聊天机器人爱好
 
 ### 新人加入要求
 
-1. 新人需要一位CAIC沙龙的正式会员推荐。在未来推荐人将作为新人的Mentor
-1. 新人需要 `watch` 沙龙活动组织的 Repository: <https://github.com/BUPT/awesome-chatbot>
+1. 通过一位CAIC沙龙的正式会员推荐。在未来推荐人将作为新人的Mentor
+1. `watch` 沙龙活动组织的 Repository: <https://github.com/BUPT/awesome-chatbot>
+1. `follow` 沙龙活动的ResearchGate Project: <https://www.researchgate.net/project/Conversational-AI-CLUB>
 1. 新人第一次加入之前，需要学习 Conversational AI Club 的活动规则、目标、规则和背景：
     1. （必读）阅读[Conversational AI Tutorial Slide](https://www.microsoft.com/en-us/research/publication/neural-approaches-to-conversational-ai/)
     1. （必读）阅读[沙龙活动纪要](https://github.com/BUPT/awesome-chatbot/issues)
