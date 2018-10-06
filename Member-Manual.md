@@ -26,7 +26,5 @@
 
 ### 论文列表
 
-[Paper List](https://bupt.github.io/awesome-chatbot/2018/08/09/convAI-paper-list/)
-[Completed Paper List](https://bupt.github.io/conversational-ai-club)
-
-
+- [Paper List](https://bupt.github.io/awesome-chatbot/2018/08/09/convAI-paper-list/)
+- [Completed Paper List](https://bupt.github.io/conversational-ai-club)
