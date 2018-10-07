@@ -33,8 +33,8 @@ else:
     1. Oral(30 - 45 mins)
     1. Posters(5 - 15 mins)
     1. 确保报告人使用定时器：
-        1. 金色 for Hard Limit (Oral/Poster 45/15 mins)
-        1. 银色 for Soft Limit (Oral/Poster 30/5 mins)
+        1. 主席负责：金色 for Hard Limit (Oral/Poster 45/15 mins)
+        1. 副主席负责：银色 for Soft Limit (Oral/Poster 30/5 mins)
 1. 学术主席(Chief Academic Counselor)点评
 1. 脑洞拓展
 1. 选出下下任轮值主席、副主席人选，并举行”受蛋仪式“
