@@ -7,7 +7,7 @@
 - 轮值主席：{YYY} @{yyy}
 - 轮值副主席： {ZZZ'} @{zzz'}
 
-## 本届沙龙内容
+## 本届沙龙内容（按发音顺序，由主席指定顺序）
 
 - Oral
     - {name1} @{github name1} [{paper name1}]({wiki url1})
