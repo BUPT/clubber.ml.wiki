@@ -2,7 +2,7 @@
 ## 1. 沙龙之前
 
 1. 监督上任轮值主席，按时发出上次活动纪要
-1. 根据上次活动纪要，以及纪要的回复（PR）情况，撰写本次活动通知
+1. 根据上次活动纪要，以及纪要的回复（PR）情况，按照[Meeting Announcement Template](https://github.com/BUPT/awesome-chatbot/wiki/Meeting-Announcement-Template)模板要求，撰写本次沙龙活动通知，并发布
 1. 如果有新会员申请Colab权限，需要将其Google账号添加到[Colab Jupter Notebook](https://colab.research.google.com/drive/1AO3bwIgzfy63ty8OSSgUPRG1PIii3oo_)的SHARE列表中，并授予EDIT权限。
 1. 按照先自愿后投票原则，选出本次沙龙的一个oral，其他为poster.
 1. Merge本次活动相关的Pull Requests
@@ -50,6 +50,6 @@ else:
 
 ## 3. 沙龙之后
 
-1. 不晚于活动结束后48小时，将本次活动的纪要发表于 <https://github.com/BUPT/awesome-chatbot/issues/> 之下
+1. 不晚于活动结束后48小时，按照[Meeting Minutes Template](https://github.com/BUPT/awesome-chatbot/wiki/Meeting-Minutes-Template)模板整理本次沙龙活动纪要，并将其发表于 <https://github.com/BUPT/awesome-chatbot/issues/> 之下
 1. 邀请下任轮值主席和副主席的GitHub账号，加入[GitHub Team `awesome-chatbot`](https://github.com/orgs/BUPT/teams/awesome-chatbot/members)并将主席设置为 `maintainer`，并确保主席收到邀请并完成加入
 1. 督促下任轮值主席，按时发出下次活动通知
