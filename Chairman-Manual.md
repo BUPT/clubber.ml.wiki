@@ -6,6 +6,7 @@
 1. 如果有新会员申请Colab权限，需要将其Google账号添加到[Colab Jupter Notebook](https://colab.research.google.com/drive/1AO3bwIgzfy63ty8OSSgUPRG1PIii3oo_)的SHARE列表中，并授予EDIT权限。
 1. 按照先自愿后投票原则，选出本次沙龙的一个oral，其他为poster.
 1. Merge本次活动相关的Pull Requests
+1. 如果轮值主席因故无法履行本次轮值主席职责，需要在不晚于活动开始前48小时，授权轮值副主席为本次轮值主席，行使本次活动职责
 
 `Oral/Poster`的确定规则:
 ```python
