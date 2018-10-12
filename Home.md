@@ -4,7 +4,7 @@ Welcome to the awesome-chatbot wiki!
 - Manual
   - [[Chairman Manual]]
   - [[Member Manual]]
-  - [[Supervisor Manual]]
+  - [[Supervisor Manual(DRAFT)|Supervisor Manual]]
   - [[Newcomer Manual]]
   - [[Pull Request Manual]]
   - [[New Post Manual]]
