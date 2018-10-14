@@ -1,4 +1,6 @@
 
+# 主席工作清单
+
 ## 1. 沙龙之前
 
 1. 监督上任轮值主席，按时发出上次活动纪要
@@ -54,3 +56,9 @@ else:
 1. 不晚于活动结束后48小时，按照[Meeting Minutes Template](https://github.com/BUPT/awesome-chatbot/wiki/Meeting-Minutes-Template)模板整理本次沙龙活动纪要，并将其发表于 <https://github.com/BUPT/awesome-chatbot/issues/> 之下
 1. 邀请下任轮值主席和副主席的GitHub账号，加入[GitHub Team `awesome-chatbot`](https://github.com/orgs/BUPT/teams/awesome-chatbot/members)并将主席设置为 `maintainer`，并确保主席收到邀请并完成加入
 1. 督促下任轮值主席，按时发出下次活动通知
+
+# 副主席工作清单
+
+1. 承担[[监事|Supervisor Manual]]角色，
+1. 辅助主席开展工作
+1. 在主席无法行使职能的时候，代替主席，肩负主席职责，开展相关工作
