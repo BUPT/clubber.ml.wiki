@@ -35,3 +35,28 @@ tags:
   - dynamic_routing
 ---
 ```
+
+### tricks
+1. 如果有特殊原因需要给博客添加密码可见，请在文件头添加`password`字段并设置为`True`
+Example:
+``` js
+---
+title: 变分自编码器及其应用
+comments: true
+mathjax: true
+categories:
+  - VAE
+tags:
+  - note
+  - code
+
+password: true
+---
+```
+
+2. 重点在最后：鉴于大家有上传笔记版论文pdf文件的需要，插入pdf方法如下：
+    1. 在笔记中添加代码：`{% pdf https://url_to_your_pdf %}`。注意：建议添加pdf文件到谷歌云盘之上，稳定可靠。
+    2. Example:
+       {% pdf https://drive.google.com/file/d/1mA1dSM1q-12pfpr75842DWO0zcvsIFbt/preview %}
+
+
