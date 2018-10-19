@@ -9,7 +9,7 @@
 ### 上传格式
 1. 根据论文笔记所属领域将笔记存放在合理的文件夹内
 2. 笔记markdown命名格式为： XXXX-XX-XX-paper-title-in-lower-case.md。"XXXX-XX-XX"为年月日；为了统一规范论文名建议一律小写。
-3. markdown文件头命名规范：
+3. markdown文件头命名规范： 注意categories字段需要首字母大写并且与所在文件夹名称相同。tags字段需要小写。
 ``` js
 ---
 title: your_file_title
