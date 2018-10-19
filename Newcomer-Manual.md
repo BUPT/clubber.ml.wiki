@@ -9,7 +9,7 @@ CAIC随时欢迎新朋友加入，前提是需要你：
 
 ### 新人加入方法
 
-回复最后一次会议纪要，进行报名即可。
+回复最后一次[沙龙活动纪要](https://github.com/BUPT/awesome-chatbot/issues)，进行报名即可。
 
 报名格式：
 
