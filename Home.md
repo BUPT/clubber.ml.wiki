@@ -8,6 +8,7 @@ Welcome to the awesome-chatbot wiki!
   - [[Newcomer Manual]]
   - [[Pull Request Manual]]
   - [[New Post Manual]]
+  - [[Colab Code Base Manual]]
 - Templates
   - Paper
     - [[Paper Oral Template]]
