@@ -14,5 +14,5 @@ Welcome to the awesome-chatbot wiki!
     - [[Paper Oral Template]]
     - [[Paper Poster Template]]
   - Meeting
-    - [[Meeting Minutes Template]]
     - [[Meeting Announcement Template]]
+    - [[Meeting Minutes Template]]
