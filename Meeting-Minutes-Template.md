@@ -5,6 +5,7 @@
 - 日期：{2018-08-26 19:00-22:00}
 - 地点：北邮科研楼821会议室
 - 轮值主席：{name} @{github name}
+- 轮值副主席：{name} @{github name}
 - 会员：{name1}, {name2}, {name3}
 - 新人：{name4}, {name5}, {name6}
 
