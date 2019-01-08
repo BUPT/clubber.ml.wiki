@@ -1,4 +1,4 @@
-## Manuals of the Club
+## Club Documentations
 
 - [[Code of Conduct]]
 - Manual
