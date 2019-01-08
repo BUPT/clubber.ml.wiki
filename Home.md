@@ -1,4 +1,4 @@
-Welcome to the awesome-chatbot wiki!
+## Manuals of the Club
 
 - [[Code of Conduct]]
 - Manual
