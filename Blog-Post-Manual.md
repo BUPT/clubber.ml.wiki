@@ -54,6 +54,7 @@ qhduan:
 ``` js
 ---
 title: 这里是 Blog 的标题
+date: 日期。请按照 "2019-01-06 12:00 +0800" 的格式填写，为了方便可以只修改年月日即可。
 author: ${your_github_username}
 comments: true
 mathjax: true
@@ -70,6 +71,7 @@ Example:
 ```yaml
 ---
 title: 胶囊（Capsule）网络
+date: 2019-01-06 12:00 +0800
 author: 824zzy
 comments: true
 mathjax: true
