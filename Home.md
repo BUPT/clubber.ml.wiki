@@ -7,7 +7,7 @@
   - [[Supervisor Manual]]
   - [[Newcomer Manual]]
   - [[Pull Request Manual]]
-  - [[New Post Manual]]
+  - [[Blog Post Manual]]
   - [[Colab Code Base Manual]]
 - Templates
   - Paper
