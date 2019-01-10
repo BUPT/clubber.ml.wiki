@@ -43,6 +43,7 @@ qhduan:
         1. 沙龙演讲照片：`seminar-${number}-talk-${talker-name}.jpg`。其中`${talker-name}`是演讲人姓名拼音
         1. 合影照片：`seminar-${number}-group-photo.jpg`
     1. 其他文件，尽量文件名和Blog Post的文件名一致，便于后续维护工作识别
+1. 在添加图片到git之前，运行`make fit-image`将图片尺寸进行调整。
 
 ### Blog Post 文件模板
 
