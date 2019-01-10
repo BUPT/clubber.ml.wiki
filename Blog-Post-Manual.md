@@ -8,7 +8,7 @@
 
 <https://github.com/BUPT/awesome-chatbot/tree/master/docs/_posts>
 
-### 添加自己的作者资料
+### 添加作者信息
 
 所有作者的基本资料，都保存在这个文件中：<https://github.com/BUPT/awesome-chatbot/blob/master/docs/_data/authors.yml>
 
