@@ -1,4 +1,8 @@
-大家所做沙龙分享内容，可以通过如下方式上传到我们的博客（<https://bupt.github.io/awesome-chatbot/>）。
+## 沙龙博客
+
+地址：<https://bupt.github.io/awesome-chatbot/>
+
+大家所做沙龙分享内容，可以通过如下方式上传到我们的博客。
 
 ### 上传地址
 
@@ -19,7 +23,11 @@
         1. 合影照片：`seminar-${number}-group-photo.jpg`
     1. 其他文件，尽量文件名和Blog Post的文件名一致，便于后续维护工作识别
 
-### Blog Post 文件格式
+### Blog Post 文件模板
+
+最好的模板，就是在目录中寻找之前的博客文章 Markdown 源文件，然后拷贝之后做适合自己的修改。
+
+下面介绍一下基本结构：
 
 ``` js
 ---
