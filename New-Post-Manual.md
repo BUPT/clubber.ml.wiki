@@ -10,8 +10,8 @@
 
 ### 上传格式
 
-1. 选择论文笔记所属分类（Category），可以参考之前的分类列表：<https://bupt.github.io/awesome-chatbot/categories/>
-1. 选择论文笔记所带标签（Tag），可以参考之前的分类列表：<https://bupt.github.io/awesome-chatbot/tags/>
+1. 选择论文笔记所属分类（Category），可以参考之前的[分类列表](https://bupt.github.io/awesome-chatbot/categories/)
+1. 选择论文笔记所带标签（Tag），可以参考之前的[分类列表](https://bupt.github.io/awesome-chatbot/tags/)
 1. 论文笔记命名格式为： XXXX-XX-XX-paper-title-in-lower-case.md。"XXXX-XX-XX"为年月日；为了统一规范论文名一律小写。
 1. markdown文件头命名规范： 注意categories字段需要首字母大写并且与所在文件夹名称相同。tags字段需要小写。
 1. 上传博客文章所需文件（如图片、PDF等），所有文件都必须存放在`docs/assets/${year}/`目录下（${year}是四位数字年份）
