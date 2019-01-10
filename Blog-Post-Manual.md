@@ -33,8 +33,8 @@ qhduan:
 
 1. 选择论文笔记所属分类（Category），可以参考之前的[分类列表](https://bupt.github.io/awesome-chatbot/categories/)
 1. 选择论文笔记所带标签（Tag），可以参考之前的[分类列表](https://bupt.github.io/awesome-chatbot/tags/)
+1. 沙龙活动会议纪要命名格式为：`XXXX-XX-XX-seminar-meeting-minutes-${number}.md`。其中`${number}`是活动编号。
 1. 论文笔记命名格式为： XXXX-XX-XX-paper-title-in-lower-case.md。"XXXX-XX-XX"为年月日；为了统一规范论文名一律小写。
-1. 沙龙活动会议纪要文件命名格式为：`XXXX-XX-XX-seminar-meeting-minutes-${number}.md`。其中${number}是活动编号。
 1. 上传博客文章所需文件（如图片、PDF等），所有文件都必须存放在`docs/assets/${year}/`目录下（${year}是四位数字年份）
 1. 所有上传文件，需要符合以下命名规则：
     1. 文件名全部小写，有空格的地方用`-`连接；
