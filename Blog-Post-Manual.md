@@ -8,6 +8,27 @@
 
 <https://github.com/BUPT/awesome-chatbot/tree/master/docs/_posts>
 
+### 添加自己的作者资料
+
+所有作者的基本资料，都保存在这个文件中：<https://github.com/BUPT/awesome-chatbot/blob/master/docs/_data/authors.yml>
+
+如果你还不在这个文件中的话，那么将自己添加进去即可，如下格式为例：
+
+```yml
+qhduan:
+  name        : "段清华"
+  bio         : "人工智障工程师"
+  avatar      : "https://avatars0.githubusercontent.com/u/3895924?s=460&v=4"
+  links:
+    - label: "Website"
+      icon: "fas fa-fw fa-link"
+      url: "http://qhduan.com"
+```
+
+其中，最核心的就是第一行的 `qhduan:` 中的 **qhduan** ，这个是你的作者id，在博客中的 `author: qhduan` 中需要引用。
+
+其他内容格式可以参考文件中其他部分。
+
 ### 上传格式
 
 1. 选择论文笔记所属分类（Category），可以参考之前的[分类列表](https://bupt.github.io/awesome-chatbot/categories/)
