@@ -1,18 +1,30 @@
-大家所做的论文笔记可以通过如下方式上传到博客（<https://bupt.github.io/awesome-chatbot/>）。
+大家所做沙龙分享内容，可以通过如下方式上传到我们的博客（<https://bupt.github.io/awesome-chatbot/>）。
 
 ### 上传地址
-#### 论文笔记正式无差版本上传地址
-<https://github.com/BUPT/awesome-chatbot/tree/master/docs/posts>
-#### 论文笔记草稿待修改版本上传地址
-<https://github.com/BUPT/awesome-chatbot/tree/master/docs/drafts>
+
+<https://github.com/BUPT/awesome-chatbot/tree/master/docs/_posts>
 
 ### 上传格式
-1. 根据论文笔记所属领域将笔记存放在合理的文件夹内
-2. 笔记markdown命名格式为： XXXX-XX-XX-paper-title-in-lower-case.md。"XXXX-XX-XX"为年月日；为了统一规范论文名建议一律小写。
-3. markdown文件头命名规范： 注意categories字段需要首字母大写并且与所在文件夹名称相同。tags字段需要小写。
+
+1. 选择论文笔记所属分类（Category），可以参考之前的分类列表：<https://bupt.github.io/awesome-chatbot/categories/>
+1. 选择论文笔记所带标签（Tag），可以参考之前的分类列表：<https://bupt.github.io/awesome-chatbot/tags/>
+1. 论文笔记命名格式为： XXXX-XX-XX-paper-title-in-lower-case.md。"XXXX-XX-XX"为年月日；为了统一规范论文名一律小写。
+1. markdown文件头命名规范： 注意categories字段需要首字母大写并且与所在文件夹名称相同。tags字段需要小写。
+1. 上传博客文章所需文件（如图片、PDF等），所有文件都必须存放在`docs/assets/${year}/`目录下（${year}是四位数字年份）
+1. 所有上传文件，需要符合以下命名规则：
+    1. 文件名全部小写，有空格的地方用`-`连接；
+    1. 如果是沙龙活动纪要相关文件，则文件名前缀按照`seminar-${number}-`命名。其中`${number}`是沙龙活动的编号
+        1. 授蛋仪式照片：`seminar-${number}-chairman-appointment.jpg`
+        1. 沙龙演讲照片：`seminar-${number}-talk-${talker-name}.jpg`。其中`${talker-name}`是演讲人姓名拼音
+        1. 合影照片：`seminar-${number}-group-photo.jpg`
+    1. 其他文件，尽量文件名和Blog Post的文件名一致，便于后续维护工作识别
+
+### Blog Post 文件格式
+
 ``` js
 ---
-title: your_file_title
+title: 这里是 Blog 的标题
+author: ${your_github_username}
 comments: true
 mathjax: true
 categories:
@@ -22,41 +34,18 @@ tags:
   - *
 ---
 ```
+
 Example:
-``` js
+
+```yaml
 ---
 title: 胶囊（Capsule）网络
+author: 824zzy
 comments: true
 mathjax: true
 categories:
-  - Classical_paper
+  - classicial paper
 tags:
   - capsule
-  - dynamic_routing
 ---
 ```
-
-### tricks
-1. 如果有特殊原因需要给博客添加密码可见，请在文件头添加`password`字段并设置为`True`
-Example:
-``` js
----
-title: 变分自编码器及其应用
-comments: true
-mathjax: true
-categories:
-  - VAE
-tags:
-  - note
-  - code
-
-password: true
----
-```
-
-2. 重点在最后：鉴于大家有上传笔记版论文pdf文件的需要，插入pdf方法如下：
-    1. 在笔记中添加代码：`{% pdf https://url_to_your_pdf %}`。注意：建议添加pdf文件到谷歌云盘之上，稳定可靠。
-    2. Example:
-       {% pdf https://drive.google.com/file/d/1mA1dSM1q-12pfpr75842DWO0zcvsIFbt/preview %}
-
-
