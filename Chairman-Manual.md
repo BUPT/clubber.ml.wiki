@@ -35,8 +35,8 @@ else:
 1. 最后一次活动回顾
 1. 新人自我介绍
 1. 展开本次活动内容
-    1. Oral(30 - 45 mins)
-    1. Posters(5 - 15 mins)
+    1. Oral(<30min, 不可以超过 45 mins，超时后每一分钟需要发￥10红包到会员群)
+    1. Posters(<5min，不可以超过 15 mins，超时后每一分钟需要发￥10红包到会员群)
     1. 为每位报告人设置定时器：
         1. 主席负责：金色 for Hard Limit (Oral/Poster 45/15 mins)
         1. 副主席负责：银色 for Soft Limit (Oral/Poster 30/5 mins)
