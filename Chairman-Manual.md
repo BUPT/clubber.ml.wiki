@@ -52,6 +52,12 @@ else:
 1. 活动结束，自由交流
 1. 轮值主席组织大家将场地复原（桌椅、白板、设备等）
 
+### 2.5 After Party (optional)
+
+Oral & Poster 活动之后，主席可以根据大家实际情况和需求，酌情组织 After Party ，比如继续前往 Laker Bar 夜宵啤酒。
+
+费用可以AA或寻找Sponsor。如果是 Sponsor ，费用可以通过 [Open Collective - AI ML Club](https://opencollective.com/ai-ml-club) 进行捐赠管理和报销。
+
 ## 3. 沙龙之后
 
 1. 不晚于活动结束后48小时，按照[Meeting Minutes Template](https://github.com/BUPT/awesome-chatbot/wiki/Meeting-Minutes-Template)模板整理本次沙龙活动纪要，并将其发表于 <https://bupt.github.com/awesome-chatbot/categories/#events> 之下。新手可以参考[Blog操作手册](https://github.com/BUPT/awesome-chatbot/wiki/Blog-Post-Manual)
