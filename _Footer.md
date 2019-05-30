@@ -1,1 +1,1 @@
-2018 - 2019, [Conversational AI Club](https://bupt.github.io/conversational-ai-club/)
+2018 - 2019, [AI ML Club](https://ai-ml.club/)
