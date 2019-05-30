@@ -14,5 +14,4 @@
     - [[Paper Oral Template]]
     - [[Paper Poster Template]]
   - Meeting
-    - [[Meeting Announcement Template]]
     - [[Meeting Minutes Template]]
