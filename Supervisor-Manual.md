@@ -28,4 +28,4 @@ I confirm that the Chairperson had followed(or not followed) the following steps
 - [ ] Members followed all the [[Member Manual]] requirements
 - [ ] Newcomers followed all the [[Newcomer Manual]] requirements
 
-> Notes: put additional information at here.
+> Notes: put additional information here.
