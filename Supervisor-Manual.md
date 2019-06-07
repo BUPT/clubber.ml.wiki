@@ -12,3 +12,18 @@
 1. 新人是否符合[[Newcomer Manual]]的要求（逐项检查）
 
 监事报告，在活动总结发布之后24小时内，以回复issue的形式进行正式发布
+
+## Supervisor Report Template
+
+> The following can be copy/paste as the report of the supervisor
+
+I, SUPERVISOR_NAME, is the Supervisor(and vice chairman) of AMC seminar S_SESSION_E_SPISODE.
+
+I confirm that the Chairperson had followed(or not followed) the following steps in this seminar:
+
+- [ ] Chairman followed all the [[Chairman Manual]] requirements
+    - [ ] Before Seminar
+    - [ ] In Seminar
+    - [ ] After Seminar
+- [ ] Members followed all the [[Member Manual]] requirements
+- [ ] Newcomers followed all the [[Newcomer Manual]] requirements
