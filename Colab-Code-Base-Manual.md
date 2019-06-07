@@ -8,14 +8,16 @@
 
 #### Example
 
-[CAIC #9 - Example of VAE : Auto-Poem](https://colab.research.google.com/drive/1RnUGJcLs_Fqlo5Gq16WPWs0U6a_XhoNX)
-### 2. 在代码库目录中添加论文cell
+[AMC S1E9 - Example of VAE: Auto-Poem](https://colab.research.google.com/drive/1RnUGJcLs_Fqlo5Gq16WPWs0U6a_XhoNX)
+
+### 2. 在代码库目录中添加论文cell
+
 - 在[代码库](https://colab.research.google.com/drive/1AO3bwIgzfy63ty8OSSgUPRG1PIii3oo_#scrollTo=6fvydVga7T0_)中添加论文cell
 - 将刚刚获取到的共享链接添加至[代码库](https://colab.research.google.com/drive/1AO3bwIgzfy63ty8OSSgUPRG1PIii3oo_#scrollTo=6fvydVga7T0_)中
 
 #### Example：参照代码库中已有例子即可
 
-### (Optional)3.将自己的代码上传至[AI ML Club的code文件夹](https://github.com/BUPT/ai-ml.club/code)下，作为二次备份。
+### (Optional)3.将自己的代码上传至[AI ML Club的code文件夹](https://github.com/BUPT/ai-ml.club/code)下，作为二次备份。
 
 #### Example:
 
