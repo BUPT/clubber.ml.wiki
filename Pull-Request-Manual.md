@@ -1,7 +1,7 @@
 
-**参加CAIC沙龙需要提交 Pull Request。**
+**参加 AMC 沙龙需要提交 Pull Request。**
 
-在 <https://github.com/BUPT/ai-ml.club> 项目中，以 Pull Request 的形式，将自己想讲解的论文进行修订。
+在 <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/papers.md> 项目中，以 Pull Request 的形式，将自己想讲解的论文进行修订。
 
 注意：请在各自的 Pull Request 的描述中，引用本会议纪要的 issue URL，以便于会议纪要进行追踪。
 
