@@ -1,1 +1,1 @@
-2018 - 2019, [AI ML Club](https://ai-ml.club/)
+2018 - 2019 [AI ML Club](https://ai-ml.club/)
