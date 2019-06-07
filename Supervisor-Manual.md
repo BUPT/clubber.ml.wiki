@@ -17,7 +17,7 @@
 
 > The following can be copy/paste as the report of the supervisor
 
-I, SUPERVISOR_NAME, is the Supervisor(and vice chairman) of AMC seminar S_SESSION_E_SPISODE.
+I, SUPERVISOR_NAME, is the Supervisor of AMC seminar S_SESSION_E_SPISODE.
 
 I confirm that the Chairperson had followed(or not followed) the following steps in this seminar:
 
