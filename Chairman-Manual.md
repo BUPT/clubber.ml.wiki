@@ -1,3 +1,8 @@
+## DEPRECATED
+
+## MOVE TO <https://ai-ml.club/manuals/chair/>
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/manuals/chair.md>
 
 # 主席工作清单
 
