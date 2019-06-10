@@ -1,3 +1,8 @@
+## DEPRECATED
+
+## MOVE TO <https://ai-ml.club/manuals/pull-request/>
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/manuals/pull-request.md>
 
 **参加 AMC 沙龙需要提交 Pull Request。**
 
