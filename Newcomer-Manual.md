@@ -1,3 +1,9 @@
+## DEPRECATED
+
+## MOVE TO <https://ai-ml.club/manuals/newcomer/>
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/manuals/newcomer.md>
+
 AI ML Club，简称 AMC ，是一个半开放的人工智能、机器学习和聊天机器人爱好者学术研究组织。
 
 AMC 随时欢迎新朋友加入，前提是需要你：
