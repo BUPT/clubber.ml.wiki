@@ -1,3 +1,9 @@
+## DEPRECATED
+
+## MOVE TO <https://ai-ml.club/manuals/vice-chair/>
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/manuals/vice-chair.md>
+
 > Supervisor: 观察员，监事
 
 参加活动，对照Manual，对每次活动进行评估，并逐项给出“是（完成）”或“否（未完成）”的正式反馈。
