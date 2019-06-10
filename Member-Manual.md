@@ -1,3 +1,9 @@
+## DEPRECATED
+
+## MOVE TO <https://ai-ml.club/manuals/member/>
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/manuals/member.md>
+
 1. 每次参加活动之前，在 <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/papers.md> 中，以 Pull Request 的形式，将自己想讲解的论文进行添加，并引用上次活动纪要的 Issue 方便关联查看。
 1. 论文笔记可以参考模板 <TBW>，以方便整理发布到本沙龙博客。
 1. **轮值主席**由**当次活动轮值主席**决定下任人选，原则上所有正式会员轮流当选。
