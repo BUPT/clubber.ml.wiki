@@ -1,3 +1,7 @@
+## DEPRECATED
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_posts/post-template.md>
+
 << 本次沙龙通知: #{n} << 
 
 # 第 {N} 次CAIC沙龙活动纪要
