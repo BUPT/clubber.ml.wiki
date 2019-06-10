@@ -1,3 +1,9 @@
+## DEPRECATED
+
+## MOVE TO <https://ai-ml.club/manuals/blog/>
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/manuals/blog.md>
+
 ## 沙龙博客
 
 地址：<https://ai-ml.club>
