@@ -1,3 +1,11 @@
+## DEPRECATED
+
+## MOVED TO <https://ai-ml.club/manuals/>
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/manuals.md>
+
+--------------
+
 ### Club Documentations
 
 - [[Code of Conduct]]
