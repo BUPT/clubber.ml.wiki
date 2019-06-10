@@ -1,3 +1,9 @@
+## DEPRECATED
+
+## MOVE TO <https://ai-ml.club/code-of-conduct/>
+
+## REPO AT <https://github.com/BUPT/ai-ml.club/blob/master/docs/_pages/code-of-conduct.md>
+
 1. Problem-driven
 1. Code first, paper second
 1. Always ask questions
